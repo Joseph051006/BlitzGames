@@ -1,4 +1,4 @@
-# games
+# Blitz Games
 
 A new Flutter project.
 
